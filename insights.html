@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Practical insights on personal finance, business strategy, and planning from Moonyen Policarpio at Moon Beyond Skies Advisory." />
+  <title>Insights | Moon Beyond Skies</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230BB5A4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='13' font-family='serif' font-weight='700'>MBS</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="mainNav" role="navigation" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Moon Beyond Skies — Home">
+        <span class="nav__logo-mark" aria-hidden="true">MBS</span>
+        <span class="nav__logo-text">Moon Beyond Skies</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li class="nav__dropdown">
+          <a href="#" class="nav__link" aria-haspopup="true">
+            Services <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav__dropdown-menu" role="menu">
+            <li role="none"><a href="finance-advisory.html" role="menuitem"><span class="nav__dd-icon nav__dd-icon--blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span><span class="nav__dd-text-group">Finance Advisory<small>For individuals &amp; families</small></span></a></li>
+            <li role="none"><a href="business-consulting.html" role="menuitem"><span class="nav__dd-icon nav__dd-icon--teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav__dd-text-group">Business Consulting<small>For owners &amp; founders</small></span></a></li>
+          </ul>
+        </li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="insights.html" class="nav__link active">Insights</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+        <li><a href="contact.html#book" class="btn btn--primary btn--sm">Book a Consultation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <header class="page-hero" aria-labelledby="insights-title">
+      <div class="page-hero__bg" aria-hidden="true">
+        <div class="page-hero__shape page-hero__shape--1"></div>
+        <div class="page-hero__shape page-hero__shape--2"></div>
+      </div>
+      <div class="container">
+        <div class="page-hero__content">
+          <p class="page-hero__eyebrow">Insights &amp; Resources</p>
+          <h1 class="page-hero__title" id="insights-title">Practical wisdom for your finances and your business</h1>
+          <p class="page-hero__description">Articles, guides, and perspectives from Moonyen — written in plain language, with real-world application.</p>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current" aria-current="page">Insights</span>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- FILTER + GRID -->
+    <section class="section" aria-labelledby="articles-heading">
+      <div class="container">
+        <div class="insights-controls" data-animate>
+          <h2 class="visually-hidden" id="articles-heading">Articles</h2>
+          <nav class="insights-filters" aria-label="Filter articles by category">
+            <button class="filter-btn filter-btn--active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="finance" aria-pressed="false">Personal Finance</button>
+            <button class="filter-btn" data-filter="business" aria-pressed="false">Business Strategy</button>
+            <button class="filter-btn" data-filter="planning" aria-pressed="false">Planning &amp; Life Events</button>
+          </nav>
+        </div>
+
+        <div class="blog-grid" id="articleGrid" role="list">
+
+          <!-- Article 1 -->
+          <article class="blog-card" data-animate data-delay="100" data-category="finance" role="listitem">
+            <div class="blog-card__image" aria-hidden="true">
+              <div class="blog-card__image-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <span class="blog-card__tag">Personal Finance</span>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta"><span>June 2025</span><span aria-hidden="true">·</span><span>7 min read</span></p>
+              <h3 class="blog-card__title"><a href="#" aria-label="Read: 5 Questions to Ask Before You Start Investing">5 Questions to Ask Before You Start Investing</a></h3>
+              <p class="blog-card__excerpt">Before putting money into the market, make sure your financial foundation is solid. Here's the framework Moonyen uses with every new client who's ready to invest.</p>
+              <a href="#" class="blog-card__link" aria-label="Read more about 5 Questions to Ask Before You Start Investing">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="blog-card" data-animate data-delay="150" data-category="business" role="listitem">
+            <div class="blog-card__image blog-card__image--consulting" aria-hidden="true">
+              <div class="blog-card__image-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <span class="blog-card__tag blog-card__tag--consulting">Business Strategy</span>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta"><span>May 2025</span><span aria-hidden="true">·</span><span>5 min read</span></p>
+              <h3 class="blog-card__title"><a href="#" aria-label="Read: Cash Flow vs. Profit: Why One Tells You More Than the Other">Cash Flow vs. Profit: Why One Tells You More Than the Other</a></h3>
+              <p class="blog-card__excerpt">Many business owners are confused when they're profitable but still can't pay their bills. The answer lies in understanding the difference between profit and cash flow — and how to manage both.</p>
+              <a href="#" class="blog-card__link" aria-label="Read more about Cash Flow vs. Profit">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="blog-card" data-animate data-delay="200" data-category="planning" role="listitem">
+            <div class="blog-card__image" aria-hidden="true">
+              <div class="blog-card__image-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <span class="blog-card__tag">Planning</span>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta"><span>April 2025</span><span aria-hidden="true">·</span><span>9 min read</span></p>
+              <h3 class="blog-card__title"><a href="#" aria-label="Read: The Estate Planning Conversation Nobody Wants to Have">The Estate Planning Conversation Nobody Wants to Have</a></h3>
+              <p class="blog-card__excerpt">Talking about what happens when you're gone is uncomfortable — but not having a plan is far more costly. Here's how to approach estate planning without the overwhelm.</p>
+              <a href="#" class="blog-card__link" aria-label="Read more about estate planning">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="blog-card" data-animate data-delay="100" data-category="business" role="listitem">
+            <div class="blog-card__image blog-card__image--consulting" aria-hidden="true">
+              <div class="blog-card__image-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/></svg>
+              </div>
+              <span class="blog-card__tag blog-card__tag--consulting">Business Strategy</span>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta"><span>March 2025</span><span aria-hidden="true">·</span><span>6 min read</span></p>
+              <h3 class="blog-card__title"><a href="#" aria-label="Read: When Is the Right Time to Hire Your First Employee?">When Is the Right Time to Hire Your First Employee?</a></h3>
+              <p class="blog-card__excerpt">Hiring too early can sink you; waiting too long can hold you back. Here's how to assess readiness using your actual financials — not just gut feeling.</p>
+              <a href="#" class="blog-card__link" aria-label="Read more about hiring readiness">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="blog-card" data-animate data-delay="150" data-category="finance" role="listitem">
+            <div class="blog-card__image" aria-hidden="true">
+              <div class="blog-card__image-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+              </div>
+              <span class="blog-card__tag">Personal Finance</span>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta"><span>February 2025</span><span aria-hidden="true">·</span><span>4 min read</span></p>
+              <h3 class="blog-card__title"><a href="#" aria-label="Read: Emergency Fund vs. Investment: Where Should Your Next Dollar Go?">Emergency Fund vs. Investment: Where Should Your Next Dollar Go?</a></h3>
+              <p class="blog-card__excerpt">The answer depends on your specific situation — and it's rarely one or the other. A simple decision framework to help you prioritize with confidence.</p>
+              <a href="#" class="blog-card__link" aria-label="Read more about emergency fund vs. investment">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="blog-card" data-animate data-delay="200" data-category="planning" role="listitem">
+            <div class="blog-card__image" aria-hidden="true">
+              <div class="blog-card__image-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <span class="blog-card__tag">Planning</span>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta"><span>January 2025</span><span aria-hidden="true">·</span><span>8 min read</span></p>
+              <h3 class="blog-card__title"><a href="#" aria-label="Read: Preparing Financially for a Major Life Change">Preparing Financially for a Major Life Change</a></h3>
+              <p class="blog-card__excerpt">Marriage, a new baby, a job change, divorce — life's biggest transitions carry real financial weight. Here's how to prepare thoughtfully, no matter what's ahead.</p>
+              <a href="#" class="blog-card__link" aria-label="Read more about preparing for major life changes">Read article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+        </div><!-- /.blog-grid -->
+      </div>
+    </section>
+
+    <!-- NEWSLETTER / CTA -->
+    <section class="section section--bg" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-block" data-animate>
+          <div class="newsletter-block__text">
+            <p class="section-eyebrow">Stay in the Loop</p>
+            <h2 class="section-title" id="newsletter-heading">Insights delivered to your inbox</h2>
+            <p>Practical perspectives on personal finance and business strategy — sent occasionally, never spammy. Unsubscribe anytime.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="newsletter-form__row">
+              <div class="form-group" style="flex:1;">
+                <label for="newsletterEmail" class="form-label visually-hidden">Your email address</label>
+                <input type="email" id="newsletterEmail" name="email" class="form-input" placeholder="Your email address" required aria-required="true" autocomplete="email" />
+              </div>
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <p class="form-privacy">We respect your privacy. <a href="privacy.html">Privacy Policy</a></p>
+            <div class="form-success newsletter-success" role="alert" aria-live="polite" style="display:none;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <p>You're subscribed! Look out for insights in your inbox soon.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo" aria-label="Moon Beyond Skies — Home">
+            <span class="nav__logo-mark" style="background:var(--teal);" aria-hidden="true">MBS</span>
+            <span class="nav__logo-text">Moon Beyond Skies</span>
+          </a>
+          <p class="footer__tagline">Finance Advisory &amp; Business Consulting by Moonyen Policarpio. Clarity, Strategy, and Growth.</p>
+          <div class="footer__social" aria-label="Social media links">
+            <a href="#" class="footer__social-link" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__col-title">Services</h3>
+          <ul class="footer__links">
+            <li><a href="finance-advisory.html" class="footer__link">Finance Advisory</a></li>
+            <li><a href="business-consulting.html" class="footer__link">Business Consulting</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__col-title">Company</h3>
+          <ul class="footer__links">
+            <li><a href="about.html" class="footer__link">About Moonyen</a></li>
+            <li><a href="insights.html" class="footer__link">Insights</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+            <li><a href="contact.html#book" class="footer__link">Book a Consultation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__col-title">Contact</h3>
+          <div class="footer__contact-item"><svg class="footer__contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>hello@moonbeyondskies.com</span></div>
+          <div class="footer__contact-item"><svg class="footer__contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.39 16.92z"/></svg><span>(555) 000-0000</span></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Moon Beyond Skies Advisory. All rights reserved.</p>
+        <nav class="footer__legal" aria-label="Legal links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Article filter functionality
+    (function() {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const articles = document.querySelectorAll('.blog-card[data-category]');
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          filterBtns.forEach(b => { b.classList.remove('filter-btn--active'); b.setAttribute('aria-pressed', 'false'); });
+          this.classList.add('filter-btn--active');
+          this.setAttribute('aria-pressed', 'true');
+          const filter = this.getAttribute('data-filter');
+          articles.forEach(article => {
+            if (filter === 'all' || article.getAttribute('data-category') === filter) {
+              article.style.display = '';
+            } else {
+              article.style.display = 'none';
+            }
+          });
+        });
+      });
+      // Newsletter form
+      const nlForm = document.getElementById('newsletterForm');
+      if (nlForm) {
+        nlForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const emailInput = this.querySelector('#newsletterEmail');
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailInput.value.trim() || !emailRegex.test(emailInput.value.trim())) {
+            emailInput.style.borderColor = '#E53E3E';
+            emailInput.focus();
+            return;
+          }
+          const btn = this.querySelector('button[type="submit"]');
+          btn.textContent = 'Subscribing...';
+          btn.disabled = true;
+          setTimeout(() => {
+            const success = this.querySelector('.newsletter-success');
+            if (success) { this.querySelector('.newsletter-form__row').style.display = 'none'; success.style.display = 'flex'; }
+          }, 900);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
